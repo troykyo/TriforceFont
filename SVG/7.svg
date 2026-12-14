@@ -1,16 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
-  <defs>
-    <style>
-      .cls-1 {
-        fill: none;
-        stroke: #231f20;
-        stroke-miterlimit: 10;
-        stroke-width: 10px;
-      }
-    </style>
-  </defs>
-  <line class="cls-1" x1="967.97" y1="790.27" x2="526.13" y2="56.37"/>
-  <line class="cls-1" x1="725.83" y1="403.35" x2="526.13" y2="787.78"/>
-  <line class="cls-1" x1="551.09" y1="51.37" x2="298.97" y2="408.34"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <polygon points="500,32.82 279.8,414.21 720.2,414.21" fill="#000000" stroke="#000000" stroke-width="10" stroke-linejoin="miter"/>
+  <polygon points="279.8,414.21 59.61,795.6 500,795.6" fill="none" stroke="#000000" stroke-width="10" stroke-linejoin="miter"/>
+  <polygon points="279.8,414.21 720.2,414.21 500,795.6" fill="#000000" stroke="#000000" stroke-width="10" stroke-linejoin="miter"/>
+  <polygon points="720.2,414.21 500,795.6 940.39,795.6" fill="#000000" stroke="#000000" stroke-width="10" stroke-linejoin="miter"/>
 </svg>
