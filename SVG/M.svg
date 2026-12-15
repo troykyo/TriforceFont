@@ -1,14 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
-  <defs>
-    <style>
-      .cls-1 {
-        fill: none;
-        stroke: #231f20;
-        stroke-miterlimit: 10;
-        stroke-width: 10px;
-      }
-    </style>
-  </defs>
-  <polyline class="cls-1" points="76.65 791.38 276.78 425.75 501.29 770.85 728.37 406.51 934.92 777.27"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>
+  <line class="edge" x1="279.8" y1="414.21" x2="59.61" y2="795.6"/>
+  <line class="edge" x1="279.8" y1="414.21" x2="500" y2="795.6"/>
+  <line class="edge" x1="720.2" y1="414.21" x2="500" y2="795.6"/>
+  <line class="edge" x1="720.2" y1="414.21" x2="940.39" y2="795.6"/>
 </svg>

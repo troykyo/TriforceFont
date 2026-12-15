@@ -1,15 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
-  <defs>
-    <style>
-      .cls-1 {
-        fill: none;
-        stroke: #231f20;
-        stroke-miterlimit: 10;
-        stroke-width: 10px;
-      }
-    </style>
-  </defs>
-  <line class="cls-1" x1="78.09" y1="794.39" x2="922.17" y2="812.92"/>
-  <line class="cls-1" x1="281.9" y1="415.59" x2="720.41" y2="425.88"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>
+  <line class="edge" x1="279.8" y1="414.21" x2="720.2" y2="414.21"/>
+  <line class="edge" x1="59.61" y1="795.6" x2="940.39" y2="795.6"/>
 </svg>

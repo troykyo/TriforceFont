@@ -1,11 +1,54 @@
 import os
 import sys
+import xml.etree.ElementTree as ET
 
 import fontforge
 
 
-SVG_DIR = "/Users/troykyo/Github/TriforceFont/SVG"
+SVG_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "SVG")
 OUTPUT_OTF = "TriforceOne-Regular.otf"
+
+
+def import_numeral(glyph, path, ascent):
+    """Union the four stroked faces and their black interiors on the 1000-unit grid."""
+    root = ET.parse(path).getroot()
+    faces = root.findall("{http://www.w3.org/2000/svg}polygon")
+    if len(faces) != 4 or root.get("viewBox") != "0 0 1000 1000":
+        raise ValueError(f"Expected four triangular faces on the numeral grid in {path}")
+
+    # Shared edges can confuse FontForge's overlap removal. The union is
+    # the expanded outer triangle minus the inset of each unfilled face.
+    def offset_triangle(points, distance):
+        # Scaling about the centroid offsets all sides of an equilateral
+        # triangle equally. Its inradius is one third of its height.
+        cx = sum(x for x, y in points) / 3
+        cy = sum(y for x, y in points) / 3
+        height = max(y for x, y in points) - min(y for x, y in points)
+        scale = 1 + 3 * distance / height
+        contour = fontforge.contour()
+        for x, y in points:
+            contour += fontforge.point(cx + scale * (x - cx), ascent - cy - scale * (y - cy))
+        contour.closed = True
+        return contour
+
+    vertices = set()
+    outlines = fontforge.layer()
+    half_width = float(faces[0].attrib["stroke-width"]) / 2
+    for face in faces:
+        points = [tuple(map(float, pair.split(","))) for pair in face.attrib["points"].split()]
+        if (len(points) != 3 or face.get("fill") not in ("none", "#000000")
+                or float(face.attrib["stroke-width"]) != 2 * half_width):
+            raise ValueError(f"Invalid numeral face in {path}")
+        vertices.update(points)
+        if face.get("fill") == "none":
+            outlines += offset_triangle(points, -half_width)
+
+    apex = min(vertices, key=lambda point: point[1])
+    outlines += offset_triangle([apex, min(vertices), max(vertices)], half_width)
+    glyph.foreground = outlines
+    glyph.round()
+    glyph.correctDirection()
+    glyph.width = 1000
 
 
 def build_font(svg_dir=SVG_DIR, output_path=OUTPUT_OTF):
@@ -27,13 +70,18 @@ def build_font(svg_dir=SVG_DIR, output_path=OUTPUT_OTF):
     imported = []
     missing = []
 
-    def import_svg(codepoint, glyph_name, svg_filename):
+    def import_svg(codepoint, glyph_name, svg_filename, numeral=False):
         path = os.path.join(svg_dir, svg_filename)
         if not os.path.exists(path):
             missing.append(svg_filename)
             return False
 
         g = f.createChar(codepoint, glyph_name)
+        if numeral:
+            import_numeral(g, path, f.ascent)
+            imported.append((glyph_name, svg_filename, codepoint))
+            return True
+
         g.importOutlines(path)
 
         # Convert open polylines/lines into glyph outlines.
@@ -54,7 +102,7 @@ def build_font(svg_dir=SVG_DIR, output_path=OUTPUT_OTF):
     space = f.createChar(0x0020, "space")
     space.width = 350
 
-    # Digits available in source (1-9). 0 is currently missing.
+    # Filled numerals use a separate polygon importer.
     digit_names = {
         "0.svg": ("zero", 0x0030),
         "1.svg": ("one", 0x0031),
@@ -68,7 +116,7 @@ def build_font(svg_dir=SVG_DIR, output_path=OUTPUT_OTF):
         "9.svg": ("nine", 0x0039),
     }
     for svg_filename, (glyph_name, codepoint) in digit_names.items():
-        import_svg(codepoint, glyph_name, svg_filename)
+        import_svg(codepoint, glyph_name, svg_filename, numeral=True)
 
     # Uppercase A-Z (source files are named A.svg .. Z.svg)
     for cp in range(ord("A"), ord("Z") + 1):
@@ -83,6 +131,23 @@ def build_font(svg_dir=SVG_DIR, output_path=OUTPUT_OTF):
 
     # Available punctuation/symbols with source filename aliases.
     symbol_map = {
+        "quotedbl.svg": ("quotedbl", 0x0022),
+        "dollar.svg": ("dollar", 0x0024),
+        "quotesingle.svg": ("quotesingle", 0x0027),
+        "parenleft.svg": ("parenleft", 0x0028),
+        "parenright.svg": ("parenright", 0x0029),
+        "comma.svg": ("comma", 0x002C),
+        "period.svg": ("period", 0x002E),
+        "colon.svg": ("colon", 0x003A),
+        "semicolon.svg": ("semicolon", 0x003B),
+        "less.svg": ("less", 0x003C),
+        "greater.svg": ("greater", 0x003E),
+        "backslash.svg": ("backslash", 0x005C),
+        "underscore.svg": ("underscore", 0x005F),
+        "grave.svg": ("grave", 0x0060),
+        "braceleft.svg": ("braceleft", 0x007B),
+        "braceright.svg": ("braceright", 0x007D),
+        "asciitilde.svg": ("asciitilde", 0x007E),
         "exclamation.svg": ("exclam", 0x0021),
         "hash.svg": ("numbersign", 0x0023),
         "percentage.svg": ("percent", 0x0025),
