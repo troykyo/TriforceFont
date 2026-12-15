@@ -131,6 +131,23 @@ def build_font(svg_dir=SVG_DIR, output_path=OUTPUT_OTF):
 
     # Available punctuation/symbols with source filename aliases.
     symbol_map = {
+        "quotedbl.svg": ("quotedbl", 0x0022),
+        "dollar.svg": ("dollar", 0x0024),
+        "quotesingle.svg": ("quotesingle", 0x0027),
+        "parenleft.svg": ("parenleft", 0x0028),
+        "parenright.svg": ("parenright", 0x0029),
+        "comma.svg": ("comma", 0x002C),
+        "period.svg": ("period", 0x002E),
+        "colon.svg": ("colon", 0x003A),
+        "semicolon.svg": ("semicolon", 0x003B),
+        "less.svg": ("less", 0x003C),
+        "greater.svg": ("greater", 0x003E),
+        "backslash.svg": ("backslash", 0x005C),
+        "underscore.svg": ("underscore", 0x005F),
+        "grave.svg": ("grave", 0x0060),
+        "braceleft.svg": ("braceleft", 0x007B),
+        "braceright.svg": ("braceright", 0x007D),
+        "asciitilde.svg": ("asciitilde", 0x007E),
         "exclamation.svg": ("exclam", 0x0021),
         "hash.svg": ("numbersign", 0x0023),
         "percentage.svg": ("percent", 0x0025),
