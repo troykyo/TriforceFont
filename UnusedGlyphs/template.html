@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TriforceOne • Unused glyph atlas</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5f0;color:#162c2a;font:15px/1.45 system-ui}header{background:#113934;color:#fafaf2;padding:35px 5vw;display:flex;align-items:center;justify-content:space-between}h1{font:normal clamp(38px,5vw,76px)/1.07 Georgia;margin:13px 0;letter-spacing:-.04em}small,.tag{font:600 12px monospace;letter-spacing:.1em;text-transform:uppercase}header small{color:#c6e884}p{margin:6px 0;max-width:70ch}header svg{width:24%;max-width:260px}nav{background:#e8ebe2;position:sticky;top:0;padding:14px 5vw;display:flex;gap:10px;align-items:center;flex-wrap:wrap;z-index:2;border-bottom:1px solid #bbc9bf}select,input,button,a{font:inherit;color:inherit}select,input,button{padding:9px 12px;border:1px solid #cbd4ca;border-radius:6px;background:white;max-width:100%}button,select{cursor:pointer}nav span{margin-left:auto;font-weight:600}main,details{margin:24px 5vw}summary{cursor:pointer;font-weight:600}section{margin-bottom:45px}h2{font:normal 34px Georgia;margin:8px 0}section>p{color:#52605b;margin-bottom:18px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:7px}.card{padding:14px 10px 10px;border:1px solid #e6e6de;position:relative}.card:hover,.card:focus-visible{border-color:#177865;background:#eef8e0}.card svg{display:block;width:90%;margin:auto}.card b{font:600 14px monospace}.card i{position:absolute;top:9px;right:9px;background:#d67a27;width:8px;height:8px;border-radius:50%}.tag{color:#32715d}dialog{border:0;border-radius:13px;color:inherit;padding:28px;width:min(94vw,540px)}dialog::backdrop{background:#0b211ec4}dialog svg{width:190px;display:block;margin:auto}dialog #close{float:right}dialog a{display:inline-block;margin-top:18px;background:#143d34;color:white;padding:10px 16px;border-radius:5px}dialog p{overflow-wrap:anywhere}code{color:#256a56} @media(max-width:700px){header svg{display:none}nav{position:static}select,input{width:100%}.grid{grid-template-columns:repeat(3,1fr)}}@media print{nav,details,dialog{display:none}header{color:black}header svg{display:none}.grid{grid-template-columns:repeat(7,1fr)}.card{break-inside:avoid}section{break-before:page}}
+</style>
+<header><div><small>TriforceOne &nbsp; / &nbsp; Design archive</small><h1>Unused glyph atlas</h1><p id="totals"></p><p>Choose a glyph to inspect its construction and open its editable SVG.</p></div>
+<svg viewBox="0 0 240 211" fill="none" stroke="#c6e884" stroke-width="1.25"><path d="M120 16L22 186H218Z M71 101H169L120 186Z"/><g stroke="none" fill="#c6e884" font-family="monospace" font-size="12" text-anchor="middle"><text x="120" y="11">A</text><text x="59" y="104">B</text><text x="181" y="104">C</text><text x="20" y="203">D</text><text x="120" y="203">E</text><text x="220" y="203">F</text></g></svg></header>
+<nav><select id="family" aria-label="Visual family"><option value="">All families</option></select><select id="mode" aria-label="Filter"><option value="">All designs</option><option value="clean">Exclude shifted copies of assigned glyphs</option><option value="sym">Vertical symmetry</option><option value="shift">Shifted copies of assigned glyphs</option><option value="one">One per rotation / reflection group</option></select><input id="query" placeholder="ID or edges, e.g. AB CE" aria-label="ID or parts"><button id="reset">Reset</button><span id="count"></span></nav>
+<details><summary>How to read the atlas · Orange dots mark shifted copies of existing glyphs</summary>
+<p>Each family groups designs by how the lines connect and which spaces they enclose. Within a family, simpler designs come first. Rotations and reflections sit together. The one-per-group filter shows one available orientation of each shape.</p>
+<p>L numbers encode the nine edges AB, AC, BC, BD, BE, CE, CF, DE, EF. F numbers encode the four filled faces ABC, BDE, BCE, CEF. Each position doubles in value, starting at 1. A is the apex, B and C are the middle row, and D, E, F are the base from left to right.</p>
+<p>Search for a code or enter several space-separated edges to require all of them. Orange dots indicate an existing shape at a different position. Position may be meaningful, as with comma and grave. The previews use slightly thicker lines for readability. Each SVG uses the original 10-unit stroke.</p></details>
+<main id="atlas"></main><dialog id="detail"></dialog>
+<script>
+const data=/*CATALOG*/;
+const notes={
+'Simple marks':'One or two joined strokes. Compare these with punctuation at text size.',
+'Bent paths':'Trace one continuous line without branching or closing a loop.',
+'Forks':'Three strokes meet at a junction. Look for stems, branches and zigzags.',
+'Four-way junctions':'Four strokes meet at one grid point, leaving no enclosed space.',
+'Detached parts':'Separate strokes or paths with open space between them.',
+'Corner triangles':'One small closed triangle at the apex or a bottom corner, with optional extensions.',
+'Inverted centers':'An enclosed central triangle points down. Follow the strokes leading away from its corners.',
+'Open interiors':'A single larger enclosure, often a diamond or a wide angular outline.',
+'Loops with satellites':'A closed form with at least one separate mark beside it.',
+'Twin windows':'Two enclosed regions share a point or an edge, or connect through a stroke.',
+'Three windows':'Dense outlines with three enclosed regions. Check the gaps at small sizes.',
+'Filled faces':'Five unused fill combinations inside the numeral frame. The empty frame is already Command.'};
+const $=id=>document.getElementById(id), rows=data.candidates, byID=new Map(rows.map(r=>[r.id,r]));
+const pts=s=>[...s].map(k=>data.vertices[k].join(',')).join(' ');
+function art(r){
+const poly=(s,on)=>'<polygon points="'+pts(s)+'" fill="'+(on?'currentColor':'none')+'"/>';
+return '<svg aria-hidden="true" viewBox="0 -50 1000 930" stroke="currentColor" stroke-width="13" fill="none" stroke-linecap="round">'+(r.id[0]=='L'?r.parts.map(s=>'<polyline points="'+pts(s)+'"/>'):data.faces.map(s=>poly(s,r.parts.includes(s)))).join('')+'</svg>'}
+$('totals').textContent=rows.length+' designs   ·   '+Object.keys(notes).length+' families   ·   '+new Set(rows.map(r=>r.group)).size+' rotation and reflection groups';
+for(const f in notes)$('family').add(new Option(f+' ('+rows.filter(r=>r.family==f).length+')',f));
+function render(){
+let seen=new Set(),m=$('mode').value,q=$('query').value.toUpperCase().trim().split(/[ ,]+/);
+let list=rows.filter(r=>{
+if($('family').value && $('family').value!=r.family)return false;
+if(!q.every(t=>r.id.includes(t)||r.parts.includes(t)))return false;
+if(m=='one'){if(seen.has(r.group))return false; seen.add(r.group)}
+return m=='clean'?!r.existing.length:m=='shift'?r.existing.length:m=='sym'?r.symmetric:true});
+$('count').textContent=list.length+' / '+rows.length;
+$('atlas').innerHTML=list.length?'':'No matches. Reset the filters to see all designs.';
+for(const [f,note] of Object.entries(notes)){
+let a=list.filter(r=>r.family==f);if(!a.length)continue;
+$('atlas').insertAdjacentHTML('beforeend','<section><span class="tag">'+a.length+' designs</span><h2>'+f+'</h2><p>'+note+'</p><div class="grid">'+a.map(r=>'<button class="card" data-id="'+r.id+'">'+art(r)+'<b>'+r.id+'</b>'+(r.existing.length?'<i title="Shifted copy"></i>':'')+'</button>').join('')+'</div></section>')}}
+function show(id){
+let r=byID.get(id),d=$('detail');
+const links=ids=>ids.map(k=>byID.has(k)?'<button data-id="'+k+'">'+k+'</button>':'<code>'+k+'</code>').join(' ');
+d.innerHTML='<button id="close">Close</button><span class="tag">'+r.family+'</span><h2>'+id+'</h2>'+art(r)+'<p><b>Construction</b> &nbsp;'+r.parts.join(' · ')+'</p><p>Vertical symmetry &nbsp;'+(r.symmetric?'Yes':'No')+'</p>'+(r.related.length?'<p>Rotations and reflections &nbsp;'+links(r.related)+'</p>':'')+(r.shifted.length?'<p>Same shape shifted &nbsp;'+links(r.shifted)+'</p>':'')+'<a href="'+r.file+'" download>Save '+id+'.svg</a>';
+d.querySelector('a').href='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(r.svg); $('close').onclick=()=>d.close();if(!d.open)d.showModal()}
+document.addEventListener('click',e=>{let b=e.target.closest('[data-id]');if(b)show(b.dataset.id)});
+for(const id of ['family','mode','query'])$(id).oninput=render;
+$('reset').onclick=()=>{for(const id of ['family','mode','query'])$(id).value='';render()};render()
+</script></html>

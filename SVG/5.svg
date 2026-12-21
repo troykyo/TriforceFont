@@ -2,5 +2,5 @@
   <polygon points="500,32.82 279.8,414.21 720.2,414.21" fill="none" stroke="#000000" stroke-width="10" stroke-linejoin="miter"/>
   <polygon points="279.8,414.21 59.61,795.6 500,795.6" fill="#000000" stroke="#000000" stroke-width="10" stroke-linejoin="miter"/>
   <polygon points="279.8,414.21 720.2,414.21 500,795.6" fill="#000000" stroke="#000000" stroke-width="10" stroke-linejoin="miter"/>
-  <polygon points="720.2,414.21 500,795.6 940.39,795.6" fill="#000000" stroke="#000000" stroke-width="10" stroke-linejoin="miter"/>
+  <polygon points="720.2,414.21 500,795.6 940.39,795.6" fill="none" stroke="#000000" stroke-width="10" stroke-linejoin="miter"/>
 </svg>

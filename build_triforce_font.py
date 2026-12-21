@@ -98,6 +98,9 @@ def build_font(svg_dir=SVG_DIR, output_path=OUTPUT_OTF):
         imported.append((glyph_name, svg_filename, codepoint))
         return True
 
+    # Unencoded fallback at glyph index zero.
+    import_svg(-1, ".notdef", "notdef.svg")
+
     # Space (no SVG)
     space = f.createChar(0x0020, "space")
     space.width = 350
@@ -131,6 +134,8 @@ def build_font(svg_dir=SVG_DIR, output_path=OUTPUT_OTF):
 
     # Available punctuation/symbols with source filename aliases.
     symbol_map = {
+        "command.svg": ("uni2318", 0x2318),  # ⌘ Command
+        "euro.svg": ("Euro", 0x20AC),
         "quotedbl.svg": ("quotedbl", 0x0022),
         "dollar.svg": ("dollar", 0x0024),
         "quotesingle.svg": ("quotesingle", 0x0027),
@@ -174,6 +179,10 @@ def build_font(svg_dir=SVG_DIR, output_path=OUTPUT_OTF):
         pass
     space.width = 350
 
+    f[".notdef"].width = 1000
+    for symbol in ("uni2318", "Euro"):
+        if symbol in f:
+            f[symbol].width = 1000
     output_abspath = os.path.abspath(output_path)
     f.generate(output_abspath)
 
