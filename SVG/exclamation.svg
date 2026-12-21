@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
   <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>
-  <line class="edge" x1="279.8" y1="414.21" x2="500" y2="795.6"/>
+  <line class="edge" x1="500" y1="32.82" x2="940.39" y2="795.6"/>
+  <line class="edge" x1="500" y1="32.82" x2="279.8" y2="414.21"/>
 </svg>
