@@ -1,16 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
-  <defs>
-    <style>
-      .cls-1 {
-        fill: none;
-        stroke: #231f20;
-        stroke-miterlimit: 10;
-        stroke-width: 10px;
-      }
-    </style>
-  </defs>
-  <polygon class="cls-1" points="508.2 779.57 277.28 408.8 496.81 49.42 717.97 400.67 508.2 779.57"/>
-  <line class="cls-1" x1="303.3" y1="408.8" x2="680.57" y2="408.8"/>
-  <line class="cls-1" x1="513.08" y1="800.71" x2="931" y2="786.08"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>
+  <line class="edge" x1="500" y1="32.82" x2="279.8" y2="414.21"/>
+  <line class="edge" x1="500" y1="32.82" x2="720.2" y2="414.21"/>
+  <line class="edge" x1="279.8" y1="414.21" x2="720.2" y2="414.21"/>
+  <line class="edge" x1="279.8" y1="414.21" x2="500" y2="795.6"/>
+  <line class="edge" x1="720.2" y1="414.21" x2="500" y2="795.6"/>
+  <line class="edge" x1="500" y1="795.6" x2="940.39" y2="795.6"/>
 </svg>
