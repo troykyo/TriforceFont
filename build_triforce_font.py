@@ -60,6 +60,10 @@ def build_font(svg_dir=SVG_DIR, output_path=OUTPUT_OTF):
     f.familyname = "TriforceOne"
     f.fullname = "TriforceOne Regular"
     f.weight = "Regular"
+    f.copyright = "Copyright (c) 2026 Troy Nachtigall"
+    f.appendSFNTName("English (US)", "License",
+                     "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)")
+    f.appendSFNTName("English (US)", "License URL", "https://creativecommons.org/licenses/by-nc/4.0/")
     f.em = 1000
     f.ascent = 800
     f.descent = 200

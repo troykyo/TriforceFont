@@ -1,4 +1,1359 @@
 {
+  "current": [
+    {
+      "id": "L067",
+      "family": "Symbols",
+      "label": "!",
+      "source": "exclamation",
+      "parts": [
+        "AB",
+        "AC",
+        "CF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"940.39\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"279.8\" y2=\"414.21\"/>\n</svg>\n",
+      "related": [
+        "L011",
+        "L137",
+        "L322",
+        "L392",
+        "L448"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L005",
+      "family": "Symbols",
+      "label": "\"",
+      "source": "quotedbl",
+      "parts": [
+        "AB",
+        "BC"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"279.8\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n</svg>\n",
+      "related": [
+        "L006",
+        "L024",
+        "L096",
+        "L144",
+        "L288"
+      ],
+      "shifted": [
+        "L136",
+        "L288"
+      ]
+    },
+    {
+      "id": "L124",
+      "family": "Symbols",
+      "label": "#",
+      "source": "hash",
+      "parts": [
+        "BC",
+        "BD",
+        "BE",
+        "CE",
+        "CF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"59.61\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"940.39\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L182",
+        "L309"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L183",
+      "family": "Symbols",
+      "label": "$",
+      "source": "dollar",
+      "parts": [
+        "AB",
+        "AC",
+        "BC",
+        "BE",
+        "CE",
+        "DE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"279.8\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"59.61\" y1=\"795.6\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L190",
+        "L252",
+        "L311",
+        "L373",
+        "L380"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L117",
+      "family": "Symbols",
+      "label": "%",
+      "source": "percentage",
+      "parts": [
+        "AB",
+        "BC",
+        "BE",
+        "CE",
+        "CF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"279.8\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"940.39\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L062",
+        "L181",
+        "L244",
+        "L310",
+        "L316"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L311",
+      "family": "Symbols",
+      "label": "&",
+      "source": "and",
+      "parts": [
+        "AB",
+        "AC",
+        "BC",
+        "BE",
+        "CE",
+        "EF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"279.8\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"795.6\" x2=\"940.39\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L183",
+        "L190",
+        "L252",
+        "L373",
+        "L380"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L006",
+      "family": "Symbols",
+      "label": "'",
+      "source": "quotesingle",
+      "parts": [
+        "AC",
+        "BC"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n</svg>\n",
+      "related": [
+        "L005",
+        "L024",
+        "L096",
+        "L144",
+        "L288"
+      ],
+      "shifted": [
+        "L144",
+        "L320"
+      ]
+    },
+    {
+      "id": "L145",
+      "family": "Symbols",
+      "label": "(",
+      "source": "parenleft",
+      "parts": [
+        "AB",
+        "BE",
+        "DE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"279.8\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"59.61\" y1=\"795.6\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L014",
+        "L069",
+        "L224",
+        "L280",
+        "L290"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L290",
+      "family": "Symbols",
+      "label": ")",
+      "source": "parenright",
+      "parts": [
+        "AC",
+        "CE",
+        "EF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"795.6\" x2=\"940.39\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L014",
+        "L069",
+        "L145",
+        "L224",
+        "L280"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L052",
+      "family": "Symbols",
+      "label": "*",
+      "source": "multiply",
+      "parts": [
+        "BC",
+        "BE",
+        "CE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [],
+      "shifted": []
+    },
+    {
+      "id": "L055",
+      "family": "Symbols",
+      "label": "+",
+      "source": "plus",
+      "parts": [
+        "AB",
+        "AC",
+        "BC",
+        "BE",
+        "CE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"279.8\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L188",
+        "L372"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L032",
+      "family": "Symbols",
+      "label": ",",
+      "source": "comma",
+      "parts": [
+        "CE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L004",
+        "L016"
+      ],
+      "shifted": [
+        "L001",
+        "L008"
+      ]
+    },
+    {
+      "id": "L004",
+      "family": "Symbols",
+      "label": "-",
+      "source": "minus",
+      "parts": [
+        "BC"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n</svg>\n",
+      "related": [
+        "L016",
+        "L032"
+      ],
+      "shifted": [
+        "L128",
+        "L256"
+      ]
+    },
+    {
+      "id": "L016",
+      "family": "Symbols",
+      "label": ".",
+      "source": "period",
+      "parts": [
+        "BE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L004",
+        "L032"
+      ],
+      "shifted": [
+        "L002",
+        "L064"
+      ]
+    },
+    {
+      "id": "L040",
+      "family": "Symbols",
+      "label": "/",
+      "source": "divide",
+      "parts": [
+        "BD",
+        "CE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"59.61\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L018",
+        "L033",
+        "L080",
+        "L132",
+        "L260"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "F015",
+      "family": "Numerals",
+      "label": "0",
+      "source": "0",
+      "parts": [
+        "ABC",
+        "BDE",
+        "BCE",
+        "CEF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <polygon points=\"500,32.82 279.8,414.21 720.2,414.21\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"279.8,414.21 59.61,795.6 500,795.6\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"279.8,414.21 720.2,414.21 500,795.6\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"720.2,414.21 500,795.6 940.39,795.6\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n</svg>\n",
+      "related": [],
+      "shifted": []
+    },
+    {
+      "id": "F001",
+      "family": "Numerals",
+      "label": "1",
+      "source": "1",
+      "parts": [
+        "ABC"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <polygon points=\"500,32.82 279.8,414.21 720.2,414.21\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"279.8,414.21 59.61,795.6 500,795.6\" fill=\"none\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"279.8,414.21 720.2,414.21 500,795.6\" fill=\"none\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"720.2,414.21 500,795.6 940.39,795.6\" fill=\"none\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n</svg>\n",
+      "related": [
+        "F002",
+        "F008"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "F010",
+      "family": "Numerals",
+      "label": "2",
+      "source": "2",
+      "parts": [
+        "BDE",
+        "CEF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <polygon points=\"500,32.82 279.8,414.21 720.2,414.21\" fill=\"none\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"279.8,414.21 59.61,795.6 500,795.6\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"279.8,414.21 720.2,414.21 500,795.6\" fill=\"none\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"720.2,414.21 500,795.6 940.39,795.6\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n</svg>\n",
+      "related": [
+        "F003",
+        "F009"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "F014",
+      "family": "Numerals",
+      "label": "3",
+      "source": "3",
+      "parts": [
+        "BDE",
+        "BCE",
+        "CEF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <polygon points=\"500,32.82 279.8,414.21 720.2,414.21\" fill=\"none\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"279.8,414.21 59.61,795.6 500,795.6\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"279.8,414.21 720.2,414.21 500,795.6\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"720.2,414.21 500,795.6 940.39,795.6\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n</svg>\n",
+      "related": [
+        "F007",
+        "F013"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "F012",
+      "family": "Numerals",
+      "label": "4",
+      "source": "4",
+      "parts": [
+        "BCE",
+        "CEF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <polygon points=\"500,32.82 279.8,414.21 720.2,414.21\" fill=\"none\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"279.8,414.21 59.61,795.6 500,795.6\" fill=\"none\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"279.8,414.21 720.2,414.21 500,795.6\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"720.2,414.21 500,795.6 940.39,795.6\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n</svg>\n",
+      "related": [
+        "F005",
+        "F006"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "F006",
+      "family": "Numerals",
+      "label": "5",
+      "source": "5",
+      "parts": [
+        "BDE",
+        "BCE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <polygon points=\"500,32.82 279.8,414.21 720.2,414.21\" fill=\"none\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"279.8,414.21 59.61,795.6 500,795.6\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"279.8,414.21 720.2,414.21 500,795.6\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"720.2,414.21 500,795.6 940.39,795.6\" fill=\"none\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n</svg>\n",
+      "related": [
+        "F005",
+        "F012"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "F007",
+      "family": "Numerals",
+      "label": "6",
+      "source": "6",
+      "parts": [
+        "ABC",
+        "BDE",
+        "BCE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <polygon points=\"500,32.82 279.8,414.21 720.2,414.21\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"279.8,414.21 59.61,795.6 500,795.6\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"279.8,414.21 720.2,414.21 500,795.6\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"720.2,414.21 500,795.6 940.39,795.6\" fill=\"none\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n</svg>\n",
+      "related": [
+        "F013",
+        "F014"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "F013",
+      "family": "Numerals",
+      "label": "7",
+      "source": "7",
+      "parts": [
+        "ABC",
+        "BCE",
+        "CEF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <polygon points=\"500,32.82 279.8,414.21 720.2,414.21\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"279.8,414.21 59.61,795.6 500,795.6\" fill=\"none\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"279.8,414.21 720.2,414.21 500,795.6\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"720.2,414.21 500,795.6 940.39,795.6\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n</svg>\n",
+      "related": [
+        "F007",
+        "F014"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "F005",
+      "family": "Numerals",
+      "label": "8",
+      "source": "8",
+      "parts": [
+        "ABC",
+        "BCE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <polygon points=\"500,32.82 279.8,414.21 720.2,414.21\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"279.8,414.21 59.61,795.6 500,795.6\" fill=\"none\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"279.8,414.21 720.2,414.21 500,795.6\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"720.2,414.21 500,795.6 940.39,795.6\" fill=\"none\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n</svg>\n",
+      "related": [
+        "F006",
+        "F012"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "F011",
+      "family": "Numerals",
+      "label": "9",
+      "source": "9",
+      "parts": [
+        "ABC",
+        "BDE",
+        "CEF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <polygon points=\"500,32.82 279.8,414.21 720.2,414.21\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"279.8,414.21 59.61,795.6 500,795.6\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"279.8,414.21 720.2,414.21 500,795.6\" fill=\"none\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n  <polygon points=\"720.2,414.21 500,795.6 940.39,795.6\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"10\" stroke-linejoin=\"miter\"/>\n</svg>\n",
+      "related": [],
+      "shifted": []
+    },
+    {
+      "id": "L132",
+      "family": "Symbols",
+      "label": ":",
+      "source": "colon",
+      "parts": [
+        "BC",
+        "DE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"59.61\" y1=\"795.6\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L018",
+        "L033",
+        "L040",
+        "L080",
+        "L260"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L148",
+      "family": "Symbols",
+      "label": ";",
+      "source": "semicolon",
+      "parts": [
+        "BC",
+        "BE",
+        "DE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"59.61\" y1=\"795.6\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L022",
+        "L037",
+        "L056",
+        "L112",
+        "L292"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L017",
+      "family": "Symbols",
+      "label": "<",
+      "source": "less",
+      "parts": [
+        "AB",
+        "BE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"279.8\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L012",
+        "L034",
+        "L068",
+        "L160",
+        "L272"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L388",
+      "family": "Symbols",
+      "label": "=",
+      "source": "equals",
+      "parts": [
+        "BC",
+        "DE",
+        "EF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"59.61\" y1=\"795.6\" x2=\"940.39\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L041",
+        "L082"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L034",
+      "family": "Symbols",
+      "label": ">",
+      "source": "greater",
+      "parts": [
+        "AC",
+        "CE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L012",
+        "L017",
+        "L068",
+        "L160",
+        "L272"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L291",
+      "family": "Symbols",
+      "label": "?",
+      "source": "question",
+      "parts": [
+        "AB",
+        "AC",
+        "CE",
+        "EF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"279.8\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"795.6\" x2=\"940.39\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L142",
+        "L147",
+        "L232",
+        "L325",
+        "L344"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L372",
+      "family": "Symbols",
+      "label": "@",
+      "source": "at",
+      "parts": [
+        "BC",
+        "BE",
+        "CE",
+        "CF",
+        "EF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"940.39\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"795.6\" x2=\"940.39\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L055",
+        "L188"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L079",
+      "family": "Letters",
+      "label": "A a",
+      "source": "A",
+      "parts": [
+        "AB",
+        "AC",
+        "BC",
+        "BD",
+        "CF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"59.61\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"940.39\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n</svg>\n",
+      "related": [
+        "L409",
+        "L482"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L159",
+      "family": "Letters",
+      "label": "B b",
+      "source": "B",
+      "parts": [
+        "AB",
+        "AC",
+        "BC",
+        "BD",
+        "BE",
+        "DE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"59.61\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"59.61\" y1=\"795.6\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L359",
+        "L504"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L139",
+      "family": "Letters",
+      "label": "C c",
+      "source": "C",
+      "parts": [
+        "AB",
+        "AC",
+        "BD",
+        "DE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"59.61\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"59.61\" y1=\"795.6\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L323",
+        "L456"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L171",
+      "family": "Letters",
+      "label": "D d",
+      "source": "D",
+      "parts": [
+        "AB",
+        "AC",
+        "BD",
+        "CE",
+        "DE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"59.61\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"59.61\" y1=\"795.6\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L339",
+        "L460"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L143",
+      "family": "Letters",
+      "label": "E e",
+      "source": "E",
+      "parts": [
+        "AB",
+        "AC",
+        "BC",
+        "BD",
+        "DE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"59.61\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"59.61\" y1=\"795.6\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L155",
+        "L327",
+        "L355",
+        "L472",
+        "L488"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L027",
+      "family": "Letters",
+      "label": "F f",
+      "source": "F",
+      "parts": [
+        "AB",
+        "AC",
+        "BD",
+        "BE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"59.61\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L099",
+        "L141",
+        "L326",
+        "L424",
+        "L464"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L337",
+      "family": "Letters",
+      "label": "G g",
+      "source": "G",
+      "parts": [
+        "AB",
+        "BE",
+        "CF",
+        "EF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"279.8\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"940.39\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"795.6\" x2=\"940.39\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L163",
+        "L170",
+        "L204",
+        "L275",
+        "L332"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L045",
+      "family": "Letters",
+      "label": "H h",
+      "source": "H",
+      "parts": [
+        "AB",
+        "BC",
+        "BD",
+        "CE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"59.61\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L057",
+        "L086",
+        "L114",
+        "L404",
+        "L420"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L009",
+      "family": "Letters",
+      "label": "I i",
+      "source": "I",
+      "parts": [
+        "AB",
+        "BD"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"59.61\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L066",
+        "L384"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L338",
+      "family": "Letters",
+      "label": "J j",
+      "source": "J",
+      "parts": [
+        "AC",
+        "BE",
+        "CF",
+        "EF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"940.39\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"795.6\" x2=\"940.39\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L043",
+        "L083",
+        "L169",
+        "L396",
+        "L452"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L029",
+      "family": "Letters",
+      "label": "K k",
+      "source": "K",
+      "parts": [
+        "AB",
+        "BC",
+        "BD",
+        "BE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"59.61\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L102",
+        "L432"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L137",
+      "family": "Letters",
+      "label": "L l",
+      "source": "L",
+      "parts": [
+        "AB",
+        "BD",
+        "DE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"59.61\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"59.61\" y1=\"795.6\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L011",
+        "L067",
+        "L322",
+        "L392",
+        "L448"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L120",
+      "family": "Letters",
+      "label": "M m",
+      "source": "M",
+      "parts": [
+        "BD",
+        "BE",
+        "CE",
+        "CF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"59.61\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"940.39\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L150",
+        "L293"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L056",
+      "family": "Letters",
+      "label": "N n",
+      "source": "N",
+      "parts": [
+        "BD",
+        "BE",
+        "CE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"59.61\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L022",
+        "L037",
+        "L112",
+        "L148",
+        "L292"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L051",
+      "family": "Letters",
+      "label": "O o",
+      "source": "O",
+      "parts": [
+        "AB",
+        "AC",
+        "BE",
+        "CE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"279.8\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L172",
+        "L340"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L059",
+      "family": "Letters",
+      "label": "P p",
+      "source": "P",
+      "parts": [
+        "AB",
+        "AC",
+        "BD",
+        "BE",
+        "CE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"59.61\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L115",
+        "L173",
+        "L342",
+        "L428",
+        "L468"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L115",
+      "family": "Letters",
+      "label": "Q q",
+      "source": "Q",
+      "parts": [
+        "AB",
+        "AC",
+        "BE",
+        "CE",
+        "CF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"279.8\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"940.39\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L059",
+        "L173",
+        "L342",
+        "L428",
+        "L468"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L031",
+      "family": "Letters",
+      "label": "R r",
+      "source": "R",
+      "parts": [
+        "AB",
+        "AC",
+        "BC",
+        "BD",
+        "BE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"59.61\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L103",
+        "L157",
+        "L358",
+        "L440",
+        "L496"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L167",
+      "family": "Letters",
+      "label": "S s",
+      "source": "S",
+      "parts": [
+        "AB",
+        "AC",
+        "BC",
+        "CE",
+        "DE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"279.8\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"59.61\" y1=\"795.6\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L186",
+        "L220",
+        "L279",
+        "L364",
+        "L369"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L025",
+      "family": "Letters",
+      "label": "T t",
+      "source": "T",
+      "parts": [
+        "AB",
+        "BD",
+        "BE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"59.61\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L013",
+        "L070",
+        "L098",
+        "L400",
+        "L416"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L112",
+      "family": "Letters",
+      "label": "U u",
+      "source": "U",
+      "parts": [
+        "BE",
+        "CE",
+        "CF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"940.39\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L022",
+        "L037",
+        "L056",
+        "L148",
+        "L292"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L048",
+      "family": "Letters",
+      "label": "V v",
+      "source": "V",
+      "parts": [
+        "BE",
+        "CE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L020",
+        "L036"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L150",
+      "family": "Letters",
+      "label": "W w",
+      "source": "W",
+      "parts": [
+        "AC",
+        "BC",
+        "BE",
+        "DE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"59.61\" y1=\"795.6\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L120",
+        "L293"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L432",
+      "family": "Letters",
+      "label": "X x",
+      "source": "X",
+      "parts": [
+        "BE",
+        "CE",
+        "DE",
+        "EF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"59.61\" y1=\"795.6\" x2=\"940.39\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L029",
+        "L102"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L070",
+      "family": "Letters",
+      "label": "Y y",
+      "source": "Y",
+      "parts": [
+        "AC",
+        "BC",
+        "CF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"940.39\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n</svg>\n",
+      "related": [
+        "L013",
+        "L025",
+        "L098",
+        "L400",
+        "L416"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L292",
+      "family": "Letters",
+      "label": "Z z",
+      "source": "Z",
+      "parts": [
+        "BC",
+        "CE",
+        "EF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"795.6\" x2=\"940.39\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L022",
+        "L037",
+        "L056",
+        "L112",
+        "L148"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L018",
+      "family": "Symbols",
+      "label": "[",
+      "source": "leftbracket",
+      "parts": [
+        "AC",
+        "BE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L033",
+        "L040",
+        "L080",
+        "L132",
+        "L260"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L065",
+      "family": "Symbols",
+      "label": "\\",
+      "source": "backslash",
+      "parts": [
+        "AB",
+        "CF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"279.8\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"940.39\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L010",
+        "L129",
+        "L192",
+        "L258",
+        "L264"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L033",
+      "family": "Symbols",
+      "label": "]",
+      "source": "rightbracket",
+      "parts": [
+        "AB",
+        "CE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"279.8\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L018",
+        "L040",
+        "L080",
+        "L132",
+        "L260"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L003",
+      "family": "Symbols",
+      "label": "^",
+      "source": "carrot",
+      "parts": [
+        "AB",
+        "AC"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"279.8\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"720.2\" y2=\"414.21\"/>\n</svg>\n",
+      "related": [
+        "L136",
+        "L320"
+      ],
+      "shifted": [
+        "L024",
+        "L096"
+      ]
+    },
+    {
+      "id": "L384",
+      "family": "Symbols",
+      "label": "_",
+      "source": "underscore",
+      "parts": [
+        "DE",
+        "EF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"59.61\" y1=\"795.6\" x2=\"940.39\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L009",
+        "L066"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L001",
+      "family": "Symbols",
+      "label": "`",
+      "source": "grave",
+      "parts": [
+        "AB"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"279.8\" y2=\"414.21\"/>\n</svg>\n",
+      "related": [
+        "L002",
+        "L008",
+        "L064",
+        "L128",
+        "L256"
+      ],
+      "shifted": [
+        "L008",
+        "L032"
+      ]
+    },
+    {
+      "id": "L153",
+      "family": "Symbols",
+      "label": "{",
+      "source": "braceleft",
+      "parts": [
+        "AB",
+        "BD",
+        "BE",
+        "DE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"59.61\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"59.61\" y1=\"795.6\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L015",
+        "L071",
+        "L354",
+        "L408",
+        "L480"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L066",
+      "family": "Symbols",
+      "label": "|",
+      "source": "pipe",
+      "parts": [
+        "AC",
+        "CF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"940.39\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L009",
+        "L384"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L354",
+      "family": "Symbols",
+      "label": "}",
+      "source": "braceright",
+      "parts": [
+        "AC",
+        "CE",
+        "CF",
+        "EF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"940.39\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"795.6\" x2=\"940.39\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L015",
+        "L071",
+        "L153",
+        "L408",
+        "L480"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L100",
+      "family": "Symbols",
+      "label": "~",
+      "source": "asciitilde",
+      "parts": [
+        "BC",
+        "CE",
+        "CF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"940.39\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L021",
+        "L028",
+        "L038",
+        "L176",
+        "L304"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L175",
+      "family": "Symbols",
+      "label": "\u20ac",
+      "source": "euro",
+      "parts": [
+        "AB",
+        "AC",
+        "BC",
+        "BD",
+        "CE",
+        "DE"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"59.61\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"59.61\" y1=\"795.6\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [
+        "L187",
+        "L343",
+        "L371",
+        "L476",
+        "L492"
+      ],
+      "shifted": []
+    },
+    {
+      "id": "L511",
+      "family": "Symbols",
+      "label": "\u2318",
+      "source": "command",
+      "parts": [
+        "AB",
+        "AC",
+        "BC",
+        "BD",
+        "BE",
+        "CE",
+        "CF",
+        "DE",
+        "EF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"59.61\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"940.39\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"59.61\" y1=\"795.6\" x2=\"940.39\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"720.2\" y2=\"414.21\"/>\n  <line class=\"edge\" x1=\"279.8\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"720.2\" y1=\"414.21\" x2=\"500\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [],
+      "shifted": []
+    },
+    {
+      "id": "L459",
+      "family": "Symbols",
+      "label": ".notdef",
+      "source": "notdef",
+      "parts": [
+        "AB",
+        "AC",
+        "BD",
+        "CF",
+        "DE",
+        "EF"
+      ],
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 1000\">\n  <defs><style>.edge { fill: none; stroke: #000000; stroke-width: 10px; }</style></defs>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"59.61\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"500\" y1=\"32.82\" x2=\"940.39\" y2=\"795.6\"/>\n  <line class=\"edge\" x1=\"59.61\" y1=\"795.6\" x2=\"940.39\" y2=\"795.6\"/>\n</svg>\n",
+      "related": [],
+      "shifted": []
+    }
+  ],
   "vertices": {
     "A": [
       500,

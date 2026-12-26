@@ -1,5 +1,5 @@
 """Run python3 generate.py from the catalog to refresh it from ../SVG."""
-import itertools, json, os, re
+import ast, itertools, json, os
 from collections import Counter, defaultdict
 from pathlib import Path
 import xml.etree.ElementTree as ET
@@ -114,7 +114,27 @@ rows.sort(key=lambda r:(len(r['parts']),r['group'],r['id']))
 assert len(rows)+len(used)==526
 print(Counter(r['family'] for r in rows),len(rows),sum(bool(r['existing']) for r in rows),len(set(r['group'] for r in rows)))
 print([(r['id'],r['existing']) for r in rows if r['existing']])
-manifest=dict(vertices=P,edges=edges,faces=faces,assigned={key(*p):v for p,v in used.items()},candidates=rows)
+# Read the builder's aliases without importing FontForge.
+builder = ast.parse(Path('../build_triforce_font.py').read_text())
+mapping = next(ast.literal_eval(n.value) for n in ast.walk(builder)
+               if isinstance(n, ast.Assign) and getattr(n.targets[0], 'id', '') == 'symbol_map')
+labels = {Path(file).stem: chr(cp) for file, (_, cp) in mapping.items()}
+current = []
+for (k,m), stem in used.items():
+    if len(stem)==1 and stem.isupper():
+        group, label = 'Letters', stem+' '+stem.lower()
+    elif stem.isdigit():
+        group, label = 'Numerals', stem
+    elif stem=='notdef':
+        group, label = 'Symbols', '.notdef'
+    else:
+        group, label = 'Symbols', labels[stem]
+    current.append(dict(id=key(k,m), family=group, label=label, source=stem,
+        parts=bits(edges if k=='L' else faces,m), svg=Path('../SVG',stem+'.svg').read_text(),
+        related=[key(k,n) for n in sorted(set(turns(k,m))) if n!=m],
+        shifted=[key(*p) for p in matches[shape(k,m)] if p!=(k,m)]))
+current.sort(key=lambda r:(r['source']=='notdef',r['label']))
+manifest=dict(current=current,vertices=P,edges=edges,faces=faces,assigned={key(*p):v for p,v in used.items()},candidates=rows)
 Path('catalog.json').write_text(json.dumps(manifest,indent=2)+'\n')
 if Path('template.html').exists():
     Path('index.html').write_text(Path('template.html').read_text().replace('/*CATALOG*/',json.dumps(manifest)))
