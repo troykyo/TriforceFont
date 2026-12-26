@@ -1,10 +1,10 @@
 # TriforceOne
 
-A geometric OpenType font by Troy Nachtigall. The glyphs use six points on an equilateral triangle.
+A geometric OpenType font by Arturo Nachtigall. The glyphs use six points on an equilateral triangle.
 
 ## License — CC BY-NC 4.0
 
-Copyright © 2026 Troy Nachtigall.
+Copyright © 2026 Arturo Nachtigall.
 
 Except where otherwise noted, the original material in this repository is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/). This includes the font, SVG artwork, glyph atlas, documentation and project scripts. See [LICENSE](LICENSE) for the full terms.
 
@@ -12,7 +12,7 @@ You may share and adapt the work for noncommercial purposes. When sharing, credi
 
 Suggested credit for the original work
 
-> [TriforceOne](https://github.com/troykyo/TriforceFont) by Troy Nachtigall, licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+> [TriforceOne](https://github.com/troykyo/TriforceFont) by Arturo Nachtigall, licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
 
 ## Explore the project
 

@@ -1,6 +1,6 @@
 # TriforceOne glyph atlas
 
-© 2026 Troy Nachtigall · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) · [Full terms](../LICENSE)
+© 2026 Arturo Nachtigall · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) · [Full terms](../LICENSE)
 
 Open **index.html** in a browser. The top section displays the assigned artwork, with both letter cases on one card. Select a drawing to download its original SVG. The filters below apply only to unused designs. It works offline and includes all candidate artwork. Choose **One per rotation / reflection group** for a first pass through 101 groups, then open a glyph to see its relatives. A code such as L012 links to an available design. A name such as period or E refers to a source file in the font. Use the SVG folder for individual editable files. Keep the ID when noting favorites.
 
