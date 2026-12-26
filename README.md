@@ -2,6 +2,10 @@
 
 A geometric OpenType font by Arturo Nachtigall. The glyphs use six points on an equilateral triangle.
 
+![TriforceOne Regular spelling TriforceOne in ivory outlines above green numerals 0–9](docs/specimen.png)
+
+[Download TriforceOne Regular](TriforceOne-Regular.otf?raw=1) · [View the full-size glyph chart](docs/glyphs.png)
+
 ## License — CC BY-NC 4.0
 
 Copyright © 2026 Arturo Nachtigall.
@@ -13,6 +17,12 @@ You may share and adapt the work for noncommercial purposes. When sharing, credi
 Suggested credit for the original work
 
 > [TriforceOne](https://github.com/troykyo/TriforceFont) by Arturo Nachtigall, licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+
+## Character set
+
+TriforceOne includes all 95 printable ASCII characters, the euro sign (€), the Command symbol (⌘) and a triangular fallback glyph. Lowercase letters share their uppercase forms.
+
+[![All 98 TriforceOne glyphs labeled by character and grouped into letters, numerals and symbols](docs/glyphs.png)](docs/glyphs.png)
 
 ## Explore the project
 
